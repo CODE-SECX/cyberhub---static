@@ -166,13 +166,14 @@ vercel
 
 Set these in your Vercel dashboard:
 
-| Variable | Value | Description |
-|----------|-------|-------------|
-| `NEXT_PUBLIC_SUPABASE_URL` | `https://xxx.supabase.co` | Your Supabase project URL |
-| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | `eyJ...` | Supabase anonymous key |
-| `SUPABASE_SERVICE_ROLE_KEY` | `eyJ...` | Supabase service role key |
-| `NEXTAUTH_SECRET` | `random-string` | NextAuth.js secret |
-| `NEXTAUTH_URL` | `https://your-domain.vercel.app` | Your production URL |
+| Variable | Value | Description | Required |
+|----------|-------|-------------|----------|
+| `NEXT_PUBLIC_SUPABASE_URL` | `https://xxx.supabase.co` | Your Supabase project URL | ✅ Yes |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | `eyJ...` | Supabase anonymous key | ✅ Yes |
+| `NEXTAUTH_SECRET` | `random-string` | NextAuth.js secret | ⚠️ Optional |
+| `NEXTAUTH_URL` | `https://your-domain.vercel.app` | Your production URL | ⚠️ Optional |
+
+**Note**: `SUPABASE_SERVICE_ROLE_KEY` is not needed for basic operations. The anon key with Row Level Security (RLS) handles permissions safely.
 
 ## 🔧 Configuration Files Explained
 

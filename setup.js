@@ -50,7 +50,9 @@ if (!fs.existsSync(envPath)) {
 # Supabase Configuration (Required)
 NEXT_PUBLIC_SUPABASE_URL=https://your-project-id.supabase.co
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key-here
-SUPABASE_SERVICE_ROLE_KEY=your-service-role-key-here
+
+# Optional: Only needed for admin operations
+# SUPABASE_SERVICE_ROLE_KEY=your-service-role-key-here
 
 # Application Configuration
 NEXTAUTH_SECRET=your-nextauth-secret-here

@@ -12,8 +12,7 @@
   "regions": ["iad1"],
   "env": {
     "NEXT_PUBLIC_SUPABASE_URL": "https://yxbicsgednccmzzvfotf.supabase.co",
-    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inl4Ymljc2dlZG5jY216enZmb3RmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTIyNTY3NzQsImV4cCI6MjA2NzgzMjc3NH0.emhhthwH0V0wz2fIl6pcG6MVWGU3lUPhoxHvXq6-Wds",
-    "SUPABASE_SERVICE_ROLE_KEY": "@supabase_service_role_key"
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inl4Ymljc2dlZG5jY216enZmb3RmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTIyNTY3NzQsImV4cCI6MjA2NzgzMjc3NH0.emhhthwH0V0wz2fIl6pcG6MVWGU3lUPhoxHvXq6-Wds"
   },
   "headers": [
     {
